@@ -3,6 +3,7 @@
 # Table of Contents
 - [Description](#description)
 - [Instructions](#instructions)
+	- [Installing Minilibx-linux](#installing-minilibx-linux)
 	- [Game](#game)
 	- [Graphic management](#graphic-management)
 	- [Map](#map)
@@ -21,6 +22,9 @@
 		relink.
 	• Your program must take a map description file with the extension .ber as a pa-
 		rameter.
+
+## Installing Minilibx-linux
+	sudo apt-get update && sudo apt-get install xorg libxext-dev zlib1g-dev libbsd-dev
 
 ## Game
 	• The player’s goal is to collect all collectibles on the map and then escape by choosing
