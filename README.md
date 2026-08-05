@@ -38,6 +38,10 @@ External Functions:
 - gettimeofday()
 - ft_printf and any equivalent YOU coded
 
+Your program should be executed as follows: 
+
+	./so_long map.ber
+
 ###	Game
 - The player’s goal is to collect all collectibles on the map and then escape by choosing
 	the shortest possible route.
